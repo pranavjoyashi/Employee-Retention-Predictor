@@ -6,7 +6,7 @@ from flask import Flask, jsonify, render_template_string, request
 
 app = Flask(__name__)
 
-with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "KNN.pkl"), "rb") as f:
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "knn.pkl"), "rb") as f:
     model = pickle.load(f)
 
 # Assumed label encoding (alphabetical). Check it against your training notebook.
